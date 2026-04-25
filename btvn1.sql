@@ -7,7 +7,7 @@ CREATE TABLE customers (
     full_name VARCHAR(100),
     phone VARCHAR(15),
     address VARCHAR(255),
-    type VARCHAR(10)  -- Normal / VIP
+    type VARCHAR(10) 
 );
 
 
@@ -23,7 +23,7 @@ CREATE TABLE orders (
     id INT AUTO_INCREMENT PRIMARY KEY,
     customer_id INT,
     order_date DATE,
-    status VARCHAR(20), -- completed / cancelled
+    status VARCHAR(20),
     FOREIGN KEY (customer_id) REFERENCES customers(id)
 );
 
@@ -53,7 +53,7 @@ INSERT INTO products (product_name, category, price, stock) VALUES
 ('Tra sua tran chau', 'Drink', 35000, 20),
 ('Banh mi trung', 'Food', 15000, 30),
 ('Dau goi Clear', 'Cosmetic', 90000, 10),
-('Xa phong Lifebuoy', 'Cosmetic', 15000, 0), -- het hang
+('Xa phong Lifebuoy', 'Cosmetic', 15000, 0), 
 ('Kem danh rang P/S', 'Cosmetic', 25000, 25),
 ('Vo hoc sinh', 'Stationery', 12000, 50),
 ('But bi Thien Long', 'Stationery', 5000, 80),
